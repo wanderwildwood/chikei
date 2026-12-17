@@ -52,7 +52,7 @@ class HouseTypeTest {
     @Test
     fun everyStyleIsInTheSystemFace() {
         for ((name, style) in all(houseTypography)) {
-            assertEquals(name, FontFamily.Default, style.fontFamily)
+            assertEquals(FontFamily.Default, style.fontFamily, name)
         }
     }
 
