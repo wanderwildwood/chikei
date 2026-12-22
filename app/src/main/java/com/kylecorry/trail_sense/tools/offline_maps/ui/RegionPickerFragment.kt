@@ -210,8 +210,15 @@ class RegionPickerFragment : BoundFragment<FragmentRegionPickerBinding>() {
         val client = client ?: return
         val chosen = packs.filter { it.id in selected }
         if (chosen.isEmpty()) return
+        // The download runs only while the app does: the screen stays on until it is over.
+        val screen = binding.root
+        screen.keepScreenOn = true
         inBackground {
-            val imported = RegionPackDownloader(requireContext(), mapService, source).download(client, chosen)
+            val imported = try {
+                RegionPackDownloader(requireContext(), mapService, source).download(client, chosen)
+            } finally {
+                screen.post { screen.keepScreenOn = false }
+            }
             if (imported > 0) {
                 onMain {
                     selected.removeAll(chosen.take(imported).map { it.id }.toSet())
