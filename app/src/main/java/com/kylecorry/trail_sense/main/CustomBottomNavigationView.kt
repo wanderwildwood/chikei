@@ -3,6 +3,8 @@ package com.kylecorry.trail_sense.main
 import android.content.Context
 import android.util.AttributeSet
 import android.view.View
+import android.widget.TextView
+import com.kylecorry.trail_sense.shared.views.WordFit
 import android.view.ViewTreeObserver
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -61,7 +63,21 @@ class CustomBottomNavigationView @JvmOverloads constructor(
         super.onDetachedFromWindow()
     }
 
+    /** Each label is one line in an equal share of the bar: it is fitted before it can be cut short. */
+    private fun fitLabels(barWidth: Int) {
+        val room = barWidth.toFloat() / menu.size.coerceAtLeast(1) - resources.displayMetrics.density * 10
+        for (i in 0 until menu.size) {
+            val item = findViewById<View>(menu[i].itemId) ?: continue
+            for (id in LABELS) {
+                val label = item.findViewById<TextView>(id) ?: continue
+                label.letterSpacing = 0f
+                WordFit.fit(label, room)
+            }
+        }
+    }
+
     override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        fitLabels(MeasureSpec.getSize(widthMeasureSpec))
         val height = contentHeight
         if (height == null) {
             super.onMeasure(widthMeasureSpec, heightMeasureSpec)
@@ -102,6 +118,10 @@ class CustomBottomNavigationView @JvmOverloads constructor(
 
     companion object {
         const val MAX_ITEM_COUNT = 8
+        private val LABELS = intArrayOf(
+            com.google.android.material.R.id.navigation_bar_item_small_label_view,
+            com.google.android.material.R.id.navigation_bar_item_large_label_view
+        )
     }
 
 }

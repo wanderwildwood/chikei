@@ -1,5 +1,6 @@
 package com.kylecorry.trail_sense.tools.tools.ui.items.render
 
+import com.kylecorry.trail_sense.shared.views.WordFit
 import android.content.res.ColorStateList
 import android.view.ViewGroup
 import androidx.core.view.isVisible
@@ -48,6 +49,11 @@ class ToolButtonToolListItemRenderer : ToolListItemRenderer {
         binding.title.textSize = 16f
         binding.title.text = item.title?.capitalizeWords()
         binding.title.isVisible = item.title != null
+        // Two tiles across; from each half: the tile's margins, the title's, and the icon with its gap
+        WordFit.fit(
+            binding.title,
+            context.resources.displayMetrics.widthPixels / 2f - Resources.dp(context, 16f + 32f + 36f)
+        )
 
         // Click action
         binding.root.setOnClickListener {
