@@ -58,14 +58,14 @@ public final class StoneTabLayout {
             TabLayout.Tab tab = tabs.getTabAt(i);
             if (tab == null) continue;
             TextView label = new TextView(c);
-            // The app's titleMedium (Lato, as MMD's), then bold, sized below.
+            // The app's titleMedium (the phone's own font), then bold, sized below.
             TypedValue appearance = new TypedValue();
             if (c.getTheme().resolveAttribute(
                     com.google.android.material.R.attr.textAppearanceTitleMedium, appearance, true)) {
                 label.setTextAppearance(appearance.resourceId);
             }
             label.setText(tab.getText());
-            label.setTypeface(Typeface.create(lato(c, label.getTypeface()), Typeface.BOLD));
+            label.setTypeface(Typeface.create(label.getTypeface(), Typeface.BOLD));
             label.setTextColor(new ColorStateList(
                     new int[][]{{android.R.attr.state_selected}, {}},
                     new int[]{Color.WHITE, Color.BLACK}));
@@ -133,21 +133,6 @@ public final class StoneTabLayout {
             if (tab != null && tab.getText() != null) text += paint.measureText(tab.getText().toString());
         }
         return text;
-    }
-
-    /** The theme's own face (Lato, set as android:fontFamily); else what the text has. */
-    private static Typeface lato(Context c, Typeface fallback) {
-        TypedValue family = new TypedValue();
-        if (c.getTheme().resolveAttribute(android.R.attr.fontFamily, family, true)
-                && family.resourceId != 0) {
-            try {
-                Typeface t = androidx.core.content.res.ResourcesCompat.getFont(c, family.resourceId);
-                if (t != null) return t;
-            } catch (RuntimeException ignored) {
-                // Not a font resource (a system family name): the text's own face will do.
-            }
-        }
-        return fallback != null ? fallback : Typeface.DEFAULT;
     }
 
     private static Typeface firstLabelTypeface(TabLayout tabs) {

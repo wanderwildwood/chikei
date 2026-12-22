@@ -5,9 +5,9 @@
         <!-- No scrollbars: a list moves a page to a swipe, and nothing else needs one. -->
         <item name="android:scrollbarThumbVertical">@android:color/transparent</item>
         <item name="android:scrollbarThumbHorizontal">@android:color/transparent</item>
-        <!-- Mudita Mindful Design's typeface, applied through the whole Material type scale -->
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <!-- The phone's own font, applied through the whole Material type scale -->
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
         <item name="textAppearanceDisplayLarge">@style/TextAppearance.Topo.DisplayLarge</item>
         <item name="textAppearanceDisplayMedium">@style/TextAppearance.Topo.DisplayMedium</item>
         <item name="textAppearanceDisplaySmall">@style/TextAppearance.Topo.DisplaySmall</item>
@@ -132,73 +132,73 @@
         <item name="android:windowDisablePreview">true</item>
     </style>
 
-    <!-- Nothing smaller than 16sp (the house floor, 4 Nov 2026): a line of 16sp Lato is 25.6 px tall
+    <!-- Nothing smaller than 16sp (the house floor, 4 Nov 2026): a line of 16sp Roboto is 24.9 px tall
          on the Kompakt, over Mudita's 24 px. The small Material styles are raised to it. -->
     <style name="TextAppearance.Topo.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
         <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
         <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.BodySmall" parent="TextAppearance.Material3.BodySmall">
         <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
         <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
         <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
     <style name="TextAppearance.Topo.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
         <item name="android:textSize">16sp</item>
-        <item name="android:fontFamily">@font/lato</item>
-        <item name="fontFamily">@font/lato</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
     </style>
 
     <style name="Theme.Transparent" parent="android:Theme">

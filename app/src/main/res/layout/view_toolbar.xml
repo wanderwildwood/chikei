@@ -11,7 +11,7 @@
     android:paddingBottom="1dp">
 
     <!-- TopAppBarMMD, as the house's Compose apps draw it: 64dp, the title at the start in
-         titleLarge (24sp Lato, never bold), the way back before it, actions after it, and the
+         titleLarge (24sp, the phone's own font, never bold), the way back before it, actions after it, and the
          rule beneath. -->
 
     <LinearLayout
