@@ -73,6 +73,8 @@ import com.kylecorry.trail_sense.shared.extensions.usePauseEffect
 import com.kylecorry.trail_sense.shared.map_layers.preferences.ui.MapLayersBottomSheet
 import com.kylecorry.trail_sense.shared.map_layers.ui.setupMapAttribution
 import com.kylecorry.trail_sense.shared.map_layers.ui.layers.getAttribution
+import com.kylecorry.trail_sense.shared.map_layers.ui.layers.getLayerById
+import com.kylecorry.trail_sense.tools.map.map_layers.ScaleBarLayer
 import com.kylecorry.trail_sense.shared.navigateWithAnimation
 import com.kylecorry.trail_sense.shared.requireMainActivity
 import com.kylecorry.trail_sense.shared.sensors.SensorService
@@ -222,6 +224,12 @@ class MapFragment : TrailSenseReactiveFragment(R.layout.fragment_tool_map) {
             onMain {
                 attributionView.text = attribution
                 attributionView.isVisible = attribution != null
+                // Two lines of credit in a large phone font would cover the scale bar; measured once laid out.
+                attributionView.post {
+                    val bar = mapView.getLayerById(ScaleBarLayer.LAYER_ID) as? ScaleBarLayer
+                    bar?.creditHeight = if (attributionView.isVisible) attributionView.height else 0
+                    mapView.invalidate()
+                }
             }
         }
 

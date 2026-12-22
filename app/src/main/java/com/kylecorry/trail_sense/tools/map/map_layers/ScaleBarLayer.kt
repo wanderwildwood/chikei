@@ -29,6 +29,9 @@ class ScaleBarLayer : OverlayLayer() {
 
     private val bottomMargin: Float = 32f
 
+    /** How tall the map's credit is, in pixels: it sits in the same corner, and the bar is drawn above it. */
+    var creditHeight: Int = 0
+
     override fun drawOverlay(
         context: Context,
         drawer: ICanvasDrawer,
@@ -39,12 +42,16 @@ class ScaleBarLayer : OverlayLayer() {
         drawer.strokeWeight(4f)
 
         val scaleSize =
-            distanceScale.getScaleDistance(units, drawer.canvas.width / 2f, map.resolutionPixels)
+            distanceScale.getScaleDistance(units, drawer.canvas.width / (if (creditHeight > 0) 3f else 2f), map.resolutionPixels)
 
         scaleBar.reset()
         distanceScale.getScaleBar(scaleSize, map.resolutionPixels, scaleBar)
-        val start = drawer.canvas.width - drawer.dp(16f) - drawer.pathWidth(scaleBar)
-        val y = drawer.canvas.height - drawer.dp(bottomMargin)
+        // Above the credit it is level with the map's buttons: shorter, and it ends before them.
+        val endMargin = drawer.dp(if (creditHeight > 0) 70f else 16f)
+        val start = drawer.canvas.width - endMargin - drawer.pathWidth(scaleBar)
+        drawer.textSize(drawer.sp(16f))
+        val aboveCredit = if (creditHeight > 0) creditHeight + drawer.sp(16f) / 2 + drawer.dp(6f) else 0f
+        val y = drawer.canvas.height - maxOf(drawer.dp(bottomMargin), aboveCredit)
         drawer.push()
         drawer.translate(start, y)
         drawer.stroke(Color.BLACK)
@@ -64,7 +71,7 @@ class ScaleBarLayer : OverlayLayer() {
             formatter.formatDistance(scaleSize, Units.getDecimalPlaces(scaleSize.units), false)
         drawer.text(
             scaleText,
-            start - drawer.textWidth(scaleText) - drawer.dp(4f),
+            start - drawer.textWidth(scaleText) - drawer.dp(14f),
             y + drawer.textHeight(scaleText) / 2
         )
     }
