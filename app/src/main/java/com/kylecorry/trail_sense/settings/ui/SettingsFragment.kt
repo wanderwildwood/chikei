@@ -57,6 +57,7 @@ class SettingsFragment : AndromedaPreferenceFragment() {
         }
 
         val darkMode = switch(R.string.pref_dark_mode)
+        darkMode?.isVisible = DarkMode.ownSwitch(requireContext())
         darkMode?.isChecked = DarkMode.on
         darkMode?.setOnPreferenceChangeListener { _, checked ->
             DarkMode.set(requireContext(), checked as Boolean)

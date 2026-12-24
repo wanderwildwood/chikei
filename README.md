@@ -99,7 +99,8 @@ Region packs from a server of your own, if you run one, draw over all of this an
   Geocaching.com Pocket Query, a cache's GPX, or an export from OpenSAK, GSAK or c:geo) and from
   the Opencaching sites for the part of the map on screen. Mark each one found or not found, and
   send your visits to the site later as field notes; nothing about what you found is sent by the app.
-- **Dark mode** is a switch in Settings, and the app follows the phone's own dark setting.
+- **Dark mode** is a switch in Settings, and the app follows the phone's own dark setting. On KompaktOS the
+  phone's own dark mode and 12 or 24-hour time are used, and Topo shows no switch for either.
 - Navigate to a marked place, with distance, bearing and elevation.
 - **User guides** (hold a finger on a tool): their text can be selected and a word sent to a
   dictionary app such as Define, which waits behind a ⋮ on the selection bar.

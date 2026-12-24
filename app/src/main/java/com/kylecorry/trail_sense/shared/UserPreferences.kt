@@ -21,6 +21,7 @@ import com.kylecorry.trail_sense.R
 import com.kylecorry.trail_sense.main.CustomBottomNavigationView
 import com.kylecorry.trail_sense.settings.backup.BackupPreferences
 import com.kylecorry.trail_sense.settings.infrastructure.AltimeterPreferences
+import com.kylecorry.trail_sense.shared.house.DarkMode
 import com.kylecorry.trail_sense.tools.augmented_reality.infrastructure.AugmentedRealityPreferences
 import com.kylecorry.trail_sense.settings.infrastructure.CameraPreferences
 import com.kylecorry.trail_sense.settings.infrastructure.CellSignalPreferences
@@ -170,7 +171,11 @@ class UserPreferences(ctx: Context) : IDeclinationPreferences {
         saveDefault = true
     )
 
-    val use24HourTime by BooleanPreference(
+    /** The phone's own setting on KompaktOS; elsewhere the switch in Units. */
+    val use24HourTime: Boolean
+        get() = if (DarkMode.phoneDecides(context)) Resources.uses24HourClock(context) else own24HourTime
+
+    private val own24HourTime by BooleanPreference(
         cache,
         getString(R.string.pref_use_24_hour),
         Resources.uses24HourClock(context),
