@@ -5,10 +5,10 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="@drawable/toolbar_rule"
-    android:minHeight="65dp"
+    android:minHeight="67dp"
     android:paddingStart="4dp"
     android:paddingEnd="4dp"
-    android:paddingBottom="1dp">
+    android:paddingBottom="3dp">
 
     <!-- TopAppBarMMD, as the house's Compose apps draw it: 64dp, the title at the start in
          titleLarge (24sp, the phone's own font, never bold), the way back before it, actions after it, and the
