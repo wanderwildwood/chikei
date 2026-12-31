@@ -1497,7 +1497,7 @@
     <string name="clock_device_time_accurate">Geräteuhr ist akkurat</string>
     <plurals name="clock_device_time_slow">
         <item quantity="one">Geräteuhr geht %d Sekunde nach</item>
-        <item quantity="other">Geräteuhr geht %s Sekunden nach</item>
+        <item quantity="other">Geräteuhr geht %d Sekunden nach</item>
     </plurals>
     <plurals name="clock_device_time_fast">
         <item quantity="one">Geräteuhr geht %d Sekunde vor</item>
@@ -1508,4 +1508,430 @@
     <string name="current_temperature">Aktuelle Temperatur</string>
     <string name="pref_navigation_show_azimuth_indicator_title">Azimutindikator anzeigen</string>
     <string name="settings_dark">Dunkelmodus</string>
+    <string name="navigation_tab">Navigieren</string>
+    <string name="feature_layer">Merkmal-Ebene</string>
+    <string name="overlay_layer">Überlagerungsebene</string>
+    <string name="replace_elevations">Höhen ersetzen</string>
+    <string name="replace_elevations_confirmation">Alle Höhen des Pfads durch das digitale Höhenmodell ersetzen?</string>
+    <string name="about">Über</string>
+    <string name="about_title">Topo %1$s</string>
+    <string name="about_what">Topografische Karten für abseits der Straße: Höhenlinien, Wege und Forststraßen, schwarz-weiß gezeichnet wie eine Papierkarte. Sobald ein Gebiet heruntergeladen ist, sind sie ohne Signal da.</string>
+    <string name="about_privacy">Dein Standort, deine Tracks und Markierungen bleiben auf diesem Telefon. Das Netz wird nur genutzt, um Kartenkacheln und Höhendaten zu holen, solange die Karte offen ist oder du ein Gebiet speicherst; Obst- und Nussbäume für das Gebiet auf dem Bildschirm, auf etwa 100 m gerundet, solange die Ebene „Sammeln“ an ist (von overpass-api.de oder, nur wenn dieser ausgelastet ist, vom öffentlichen Overpass-Server von Private.coffee, und von Falling Fruit, mit der Nummer eines Falling-Fruit-Orts, den du öffnest); Straßen und Wege für dieses gerundete Gebiet, von denselben Overpass-Servern, solange die Ebene „Straßen“ an ist; und Regionspakete von einem Server, den du einstellst, wenn du danach fragst. „Lamas füttern“ unter „Über“ öffnet nur beim Drücken eine Spenden-Seite (square.link) in deinem Browser. Die App sendet dorthin nichts; wenn du etwas gibst, wird die Zahlung auf dieser Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_after">Nach Trail Sense von Kyle Corry, dessen Sensoren, Pfade, Wegpunkte und Kartenzeichnung diese App unter der MIT-Lizenz übernimmt.</string>
+    <string name="about_geocaches_credit">Geocaches folgt c:geos Umgang mit GPX, OKAPI und Feldnotizen (Apache-2.0).</string>
+    <string name="about_licence">Topo ist freie Software unter der GNU General Public License v3, Copyright wander wildwood für die Änderungen in diesem Fork.</string>
+    <string name="about_bundled">Lato, SIL Open Font License 1.1. Karten: USGS The National Map (gemeinfrei); OpenTopoMap (CC-BY-SA), von OpenStreetMap-Mitwirkenden (ODbL) und SRTM; Terrain Tiles von Mapzen auf dem AWS Registry of Open Data, aus USGS 3DEP, SRTM und GMTED2010, NOAA ETOPO1, Copernicus EU-DEM (von der Europäischen Union finanziert), ArcticDEM (DigitalGlobe-Bilder, NSF-Förderungen 1043681, 1559691 und 1542736), Geoscience Australia, Kanada (Open Government License – Canada), INEGI, LINZ, Kartverket, der Environment Agency (UK) und data.gv.at; die Umrisse der USA von Natural Earth. Sammeln: OpenStreetMap-Mitwirkende (ODbL), über die Overpass-API (overpass-api.de oder, wenn dieser ausgelastet ist, Private.coffees öffentlicher Server); Fundorte essbarer Pflanzen von Falling Fruit (fallingfruit.org) und seinen Quellen, unter der Lizenz des jeweiligen Datensatzes (meist ODbL). Regionspakete enthalten OpenStreetMap und die öffentlichen Register, aus denen jede Region gebaut ist: in den USA der USDA Forest Service, USGS PAD-US und 3DEP, das Census Bureau und Parzellen der Countys; anderswo Protected Planet (WDPA) und Copernicus DEM.</string>
+    <string name="about_privacy_title">Datenschutz</string>
+    <string name="about_terms_title">Bedingungen</string>
+    <string name="about_feed_the_llamas">Lamas füttern</string>
+    <string name="about_terms_donation">Eine Spende über „Lamas füttern“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende dieselbe.</string>
+    <string name="map_source">Karte</string>
+    <string name="map_source_automatic">Automatisch: USGS-Topo in den USA, sonst OpenTopoMap</string>
+    <string name="map_source_usgs">USGS-Topo (nur USA)</string>
+    <string name="map_source_opentopomap">OpenTopoMap</string>
+    <string name="map_source_packs">Nur meine Regionspakete</string>
+    <string name="topo_map">Topo-Karte</string>
+    <string name="map_layer_topo_base_description">Eine Topo-Karte ohne Einrichtung: USGS in den USA, sonst OpenTopoMap, Höhenlinien überall. Deine eigenen Regionspakete werden darüber gezeichnet.</string>
+    <string name="saved_areas">Gespeicherte Gebiete</string>
+    <string name="saved_areas_summary">Gebiete, die ohne Signal funktionieren</string>
+    <string name="saved_areas_intro">Diese funktionieren ohne Signal: die USGS-Topo-Karte in den USA und Höhenlinien überall. Außerhalb davon zeigt sich höchstens noch die Karte, die du zuletzt angesehen hast.</string>
+    <string name="saved_areas_none">Noch keine Gebiete gespeichert. Öffne auf der Karte das Menü und wähle „Dieses Gebiet speichern“.</string>
+    <string name="saved_area_holds_map">Topo-Karte und Höhenlinien</string>
+    <string name="saved_area_holds_contours">Höhenlinien</string>
+    <string name="saved_area_detail">%1$s · %2$s · %3$s</string>
+    <string name="saved_area_delete_armed">%s löschen — noch einmal tippen</string>
+    <string name="saved_area_default_name">Gebiet gespeichert am %s</string>
+    <string name="save_this_area">Dieses Gebiet speichern</string>
+    <string name="save_area_message">Etwa %1$s: %2$s für den Bildschirminhalt, zur Nutzung ohne Signal.</string>
+    <string name="save_area_holds_map">die Topo-Karte und Höhenlinien</string>
+    <string name="save_area_holds_contours">Höhenlinien</string>
+    <string name="area_forage_not_kept">Die Obst- und Nussbäume konnten nicht mitgespeichert werden: Das Gebiet ist zu groß dafür, oder der Server hat nicht geantwortet.</string>
+    <string name="area_streets_not_kept">Die Straßen konnten nicht mitgespeichert werden: Das Gebiet ist zu groß dafür, oder der Server hat nicht geantwortet.</string>
+    <string name="save_area_holds_forage">%s und die Obst- und Nussbäume in der Ebene „Sammeln“,</string>
+    <string name="save_area_holds_streets">%s und die Straßen in der Ebene „Straßen“,</string>
+    <string name="save_area_holds_geocaches">%s und die Opencaching-Caches in der Ebene „Geocaches“,</string>
+    <string name="save_area_too_big">Dieses Gebiet ist zu groß, um auf einmal gespeichert zu werden: etwa %s. Zoome hinein und speichere ein kleineres Gebiet.</string>
+    <string name="saving_area">Gebiet wird gespeichert</string>
+    <string name="area_saved">%1$s gespeichert (%2$s)</string>
+    <string name="area_not_saved">Nicht gespeichert</string>
+    <string name="area_not_saved_message">Es gibt kein Signal, um die Karte zu holen. Versuche es erneut, wo eins ist.</string>
+    <string name="area_partly_saved">Teilweise gespeichert</string>
+    <string name="area_partly_saved_message">%1$s (%2$s) fehlen %3$d von %4$d Karten- und Höhenkacheln: Sie konnten nicht geholt werden, darum können an diesen Stellen ohne Signal Karte oder Höhenlinien fehlen. Erneut versuchen holt nur, was fehlt.</string>
+    <string name="area_save_try_again">Erneut versuchen</string>
+    <string name="area_save_keep_it">Behalten</string>
+    <string name="streets">Straßen</string>
+    <string name="map_layer_streets_description">Jede Straße und jeder Weg, in Stücke von etwa 25 m zerlegt: dünn, wo du nicht warst, dick, wo ein aufgezeichneter oder importierter Track war. Straßen kommen einmal pro Ort von OpenStreetMap und werden gespeichert; der begangene Teil wird auf dem Telefon ermittelt.</string>
+    <string name="streets_attribution_long">Straßen von OpenStreetMap-Mitwirkenden (ODbL), über die Overpass-API (overpass-api.de oder, wenn dieser ausgelastet ist, von Private.coffees öffentlichem Server).</string>
+    <string name="streets_zoom_in">Zoome hinein, um die Straßen zu sehen</string>
+    <string name="streets_walked_share">%d%% der Straßen hier begangen</string>
+    <string name="streets_none">Hier noch keine Straßen gespeichert</string>
+    <string name="forage">Sammeln</string>
+    <string name="map_layer_forage_description">Obst- und Nussbäume und -sträucher, von OpenStreetMap und Falling Fruit, für den Bildschirminhalt geholt, solange diese Ebene an ist. Pilze werden nie angezeigt.</string>
+    <string name="map_layer_forage_description_osm">Obst- und Nussbäume und -sträucher, von OpenStreetMap, für den Bildschirminhalt geholt, solange diese Ebene an ist. Pilze werden nie angezeigt.</string>
+    <string name="forage_attribution_long">Bäume von OpenStreetMap-Mitwirkenden (ODbL), über die Overpass-API (overpass-api.de oder, wenn dieser ausgelastet ist, von Private.coffees öffentlichem Server). Fundorte essbarer Pflanzen von Falling Fruit (fallingfruit.org) und seinen Quellen, unter der Lizenz des jeweiligen Datensatzes (meist ODbL).</string>
+    <string name="forage_attribution_long_osm">Bäume von OpenStreetMap-Mitwirkenden (ODbL), über die Overpass-API (overpass-api.de oder, wenn dieser ausgelastet ist, von Private.coffees öffentlichem Server).</string>
+    <string name="forage_zoom_in">Zoome hinein, um Obst- und Nussbäume zu sehen</string>
+    <string name="forage_check">Vor dem Pflücken prüfen: Manche Orte liegen auf Privatgrund oder gibt es nicht mehr.</string>
+    <string name="forage_credit_falling_fruit">Fundorte essbarer Pflanzen von Falling Fruit (fallingfruit.org) und seinen Quellen, unter der Lizenz des jeweiligen Datensatzes (meist ODbL).</string>
+    <string name="forage_credit_osm">Von OpenStreetMap (openstreetmap.org), © OpenStreetMap-Mitwirkende, unter der ODbL.</string>
+    <string name="forage_source_osm">OpenStreetMap-Knoten %s</string>
+    <string name="forage_source_dataset">Quelle: %1$s. Lizenz: %2$s</string>
+    <string name="forage_source_dataset_no_licence">Quelle: %s</string>
+    <string name="forage_source_falling_fruit_users">Von Falling-Fruit-Nutzern hinzugefügt.</string>
+    <string name="forage_details_offline">Mehr zu diesem Ort braucht eine Verbindung.</string>
+    <string name="forage_season">Saison: %1$s bis %2$s</string>
+    <string name="forage_season_one">Saison: %s</string>
+    <string name="forage_unverified">Ungeprüft: Jemand hielt diesen Eintrag für möglicherweise falsch.</string>
+    <string name="forage_access_owner">Auf dem Land der Person, die ihn hinzugefügt hat</string>
+    <string name="forage_access_permission">Mit Erlaubnis des Eigentümers hinzugefügt</string>
+    <string name="forage_access_public">Auf öffentlichem Land</string>
+    <string name="forage_access_overhanging">Auf Privatgrund, über öffentliches Land ragend</string>
+    <string name="forage_access_private">Auf Privatgrund</string>
+    <string name="forage_access_permissive">Mit Duldung des Eigentümers zugänglich</string>
+    <string name="forage_access_customers">Für Kundschaft</string>
+    <string name="forage_access_other">Zugang: %s</string>
+    <string-array name="forage_taxa_names">
+        <item>Apfel</item>
+        <item>Birne</item>
+        <item>Quitte</item>
+        <item>Mispel</item>
+        <item>Süßkirsche</item>
+        <item>Sauerkirsche</item>
+        <item>Pflaume</item>
+        <item>Japanische Pflaume</item>
+        <item>Mirabelle</item>
+        <item>Schlehe</item>
+        <item>Zwetschge</item>
+        <item>Amerikanische Wildpflaume</item>
+        <item>Strandpflaume</item>
+        <item>Spätblühende Traubenkirsche</item>
+        <item>Amerikanische Traubenkirsche</item>
+        <item>Pfirsich</item>
+        <item>Aprikose</item>
+        <item>Mandel</item>
+        <item>Maulbeere</item>
+        <item>Walnuss</item>
+        <item>Pekannuss</item>
+        <item>Hickorynuss</item>
+        <item>Esskastanie</item>
+        <item>Haselnuss</item>
+        <item>Persimone</item>
+        <item>Dreilappige Papau</item>
+        <item>Felsenbirne</item>
+        <item>Holunder</item>
+        <item>Amerikanischer Holunder</item>
+        <item>Blauer Holunder</item>
+        <item>Brombeere</item>
+        <item>Heidelbeere</item>
+        <item>Amerikanische Heidelbeere</item>
+        <item>Johannisbeere</item>
+        <item>Erdbeere</item>
+        <item>Zitrusfrucht</item>
+        <item>Olive</item>
+        <item>Feige</item>
+        <item>Weinrebe</item>
+        <item>Kiwi</item>
+        <item>Wollmispel</item>
+        <item>Granatapfel</item>
+        <item>Feijoa</item>
+        <item>Feijoa</item>
+        <item>Guave</item>
+        <item>Mango</item>
+        <item>Avocado</item>
+        <item>Jujube</item>
+        <item>Herbst-Ölweide</item>
+        <item>Sanddorn</item>
+        <item>Chinesischer Weißdorn</item>
+        <item>Azarole</item>
+        <item>Apfelbeere</item>
+        <item>Kornelkirsche</item>
+        <item>Pinie</item>
+        <item>Pinyon-Kiefer</item>
+        <item>Einblättrige Pinyon-Kiefer</item>
+        <item>Mexikanische Pinyon-Kiefer</item>
+        <item>Parry-Pinyon-Kiefer</item>
+        <item>Koreakiefer</item>
+        <item>Sibirische Zirbelkiefer</item>
+        <item>Zirbelkiefer</item>
+        <item>Chilgoza-Kiefer</item>
+        <item>Erdbeerbaum</item>
+        <item>Dattelpalme</item>
+        <item>Papaya</item>
+        <item>Cherimoya</item>
+        <item>Banane</item>
+        <item>Jackfrucht</item>
+        <item>Litschi</item>
+        <item>Macadamianuss</item>
+        <item>Pistazie</item>
+        <item>Johannisbrot</item>
+        <item>Feigenkaktus</item>
+        <item>Sibirische Blaubeere</item>
+        <item>Büffelbeere</item>
+        <item>Speierling</item>
+    </string-array>
+    <string name="about_close">Schließen</string>
+    <string name="about_privacy_policy">Datenschutzerklärung</string>
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_back">Zurück</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">Für %s ist hier kein LizenztEXT nötig.</string>
+    <string name="licences_licence">Topo ist freie Software: GPL-3.0-only, Copyright wander wildwood für die Änderungen in diesem Fork; der Code, auf dem es aufbaut, ist Trail Sense von Kyle Corry (MIT). Was als Grundlage dient, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (Volltext)</string>
+    <string name="licences_full_apache">Apache License 2.0 (Volltext)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (Volltext)</string>
+    <string name="about_no_browser_address">Es ist kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="about_no_browser">Auf diesem Telefon gibt es keinen Browser, um das zu öffnen.</string>
+    <string name="share_path">GPX teilen</string>
+    <string name="here_actions">Hier</string>
+    <string name="mark_here">Hier markieren</string>
+    <string name="call_for_help_here">Von hier aus Hilfe rufen</string>
+    <string name="show_in_topo">In Topo anzeigen</string>
+    <string name="record_track">Track aufzeichnen</string>
+    <string name="stop_recording">Aufzeichnung beenden</string>
+    <string name="download_region">Region herunterladen</string>
+    <string name="download">Herunterladen</string>
+    <string name="downloading_region">%1$s wird heruntergeladen</string>
+    <string name="region_pack_server">Kartenserver</string>
+    <string name="region_pack_server_description">Die Adresse des Regionspaket-Servers, z. B. https://maps.example.ts.net</string>
+    <string name="region_pack_unreachable">Kartenserver nicht erreichbar</string>
+    <string name="region_pack_unreachable_message">Unter %1$s hat nichts geantwortet. Prüfe die Adresse unter Einstellungen &gt; Offlinekarten und dass du verbunden bist.</string>
+    <string name="region_pack_none">Der Kartenserver hat noch keine Regionen</string>
+    <string name="region_pack_ready">%1$s ist fertig</string>
+    <string name="region_pack_failed">Download fehlgeschlagen</string>
+    <string name="region_packs">Regionspakete</string>
+    <string name="region_packs_ready">%1$d Regionen sind fertig</string>
+    <string name="downloading_region_of">%1$s wird heruntergeladen (%2$d von %3$d)</string>
+    <string name="region_pack_have">✓ vorhanden</string>
+    <string name="region_pack_update">aktualisieren</string>
+    <string name="region_pack_here">hier</string>
+    <string name="region_picker_hint">Tippe auf Quadrate, um sie auszuwählen. ✓ ist schon auf dem Telefon.</string>
+    <string name="download_regions_button">%1$d herunterladen (%2$s)</string>
+    <string name="scientific_name">Wissenschaftlicher Name</string>
+    <string name="field_guide_name_display">Namensanzeige</string>
+    <string name="built_in_pages">Eingebaute Seiten</string>
+    <string name="hide_field_guide_page_message">%1$s\n\nDu kannst diese Seite in den Einstellungen des Feldführers wieder einblenden.</string>
+    <string name="common_name">Gebräuchlicher Name</string>
+    <string name="both_names">Beide Namen</string>
+    <string name="pref_navigation_draw_compass_dial_bezel_title">Kompassrad-Rahmen anzeigen</string>
+    <string name="pref_navigation_draw_compass_dial_bezel_summary">Gradmarkierungen um das Kompassrad zeichnen</string>
+    <string name="pref_navigation_show_azimuth_indicator_summary">Die aktuelle Peilung auf dem Kompass hervorheben</string>
+    <string name="pref_bubble_level_threshold_title">Waagerecht-Schwelle</string>
+    <string name="battery_deep_sleep">Tiefschlaf: %1$s (zuletzt %2$s)</string>
+    <string name="bubble_level_angles">X: %1$s\nY: %2$s\nWinkel: %3$s</string>
+    <string name="track_detail">Track-Detail</string>
+    <string name="track_detail_low">Gering: ein Punkt pro Minute</string>
+    <string name="track_detail_medium">Mittel: alle 30 Sekunden</string>
+    <string name="track_detail_high">Hoch: alle 10 Sekunden</string>
+    <string name="track_detail_highest">Höchste: alle 5 Sekunden, höchster Akkuverbrauch</string>
+    <string name="pref_backtrack_min_distance_title">Mindestabstand zwischen Punkten</string>
+    <string name="pref_backtrack_min_distance_summary">Punkte, die näher am vorherigen liegen, werden nicht aufgezeichnet. Auf 0 setzen, um jeden Punkt aufzuzeichnen.</string>
+    <string name="pref_gps_accuracy_requirement_title">Genauigkeitsfilter</string>
+    <string name="gps_accuracy_filter_summary">Genauigkeit %1$s, bis zu %2$s warten</string>
+    <string name="gps_accuracy_target">Genauigkeit: %1$s</string>
+    <string name="gps_accuracy_wait">Maximale Wartezeit: %1$s</string>
+    <string name="onboarding_privacy">- Dein Standort bleibt auf diesem Telefon. Topo hat kein Konto, keine Analyse und keine Werbung\n\n- Topo nutzt das Internet nur, um Karten von dem Kartenserver herunterzuladen, den du wählst, und nur, wenn du darum bittest\n\n- Der Standort wird genutzt, um dich auf der Karte anzuzeigen, deinen Track aufzuzeichnen und zu markierten Orten zu navigieren\n\n- Wenn du lieber keine Standortberechtigung erteilst, kannst du unter Einstellungen &gt; Sensoren &gt; GPS eine Position von Hand eingeben\n\n- Nach dem Weiter wirst du nach der Standortberechtigung gefragt</string>
+    <string name="pref_gps_power_usage_title">GPS-Energieverbrauch</string>
+    <string name="pref_backtrack_gps_power_usage_title">GPS-Energieverbrauch für Rückweg</string>
+    <string name="gps_power_usage_low">Akku sparen</string>
+    <string name="gps_power_usage_balanced">Ausgewogen</string>
+    <string name="gps_power_usage_high">Hohe Genauigkeit</string>
+    <string name="gps_power_usage_inherit">Von den GPS-Einstellungen übernehmen</string>
+    <string name="pref_backtrack_keep_awake_summary">Bei Häufigkeit unter 15 Minuten</string>
+    <string name="pref_backtrack_keep_awake_title">Gerät wach halten</string>
+    <string name="map_calibration_clear_message">Änderst du die Kartenprojektion, werden deine Kalibrierungsänderungen gelöscht.</string>
+    <string name="pref_large_tile_cache_title">Großen Kachel-Cache für Karten verwenden</string>
+    <string name="pref_copy_trail_maps_summary">Beim Import. Wenn aus, wird die Originaldatei verwendet und muss auf deinem Gerät bleiben.</string>
+    <string name="stone">Stone</string>
+    <string name="stone_format">%s st</string>
+    <string name="delete_packing_list_item">Eintrag löschen?</string>
+    <string name="export_logs">Protokolle exportieren</string>
+    <string name="external_storage">Externer Speicher</string>
+    <string name="external_storage_diagnostic_instructions">Der System-Dateiauswähler hat keine Berechtigung, auf Dateien auf deinem Gerät zuzugreifen. Das kann Topo daran hindern, gewählte Dateien zu öffnen oder zu speichern. Aktiviere „Zugriff auf alle Dateien verwalten“ für den System-Dateiauswähler (er heißt vielleicht „Externer Speicher“).</string>
+    <string name="location_permission">Standortberechtigung</string>
+    <string name="gpx_nothing_to_import">In dieser Datei gibt es keine Pfade oder Wegpunkte.</string>
+    <string name="gpx_too_many_waypoints">Diese Datei enthält mehr als %d Wegpunkte, zu viele, um sie als Wegmarken hinzuzufügen.</string>
+    <plurals name="import_beacons_message">
+        <item quantity="one">Diesen %d Wegpunkt aus dieser Datei zu deinen Wegmarken hinzufügen?</item>
+        <item quantity="other">%d Wegpunkte aus dieser Datei zu deinen Wegmarken hinzufügen?</item>
+    </plurals>
+    <string name="created">Erstellt</string>
+    <string name="selection_share">Teilen</string>
+    <string name="onboarding_explore">- Topografische Karten für unterwegs, ohne Einrichtung: USGS-Topo in den USA, sonst OpenTopoMap, Höhenlinien überall\n\n- Speichere die Gebiete, die du brauchst, über das Kartenmenü; sie funktionieren ohne Signal\n\n- Zeichne deinen Track auf, markiere Orte und navigiere dorthin\n\n- Sende einen Track als GPX an CalTopo oder anderswohin</string>
+    <string name="average_pace">Durchschnittstempo</string>
+    <string name="pref_pedometer_average_pace_time_title">Durchschnittstempo-Zeit</string>
+    <string name="current_pace">Aktuelles Tempo</string>
+    <string name="exporting">Wird exportiert</string>
+    <string name="export_failed">Export nicht möglich</string>
+    <string name="active_time">Aktive Zeit</string>
+    <string name="active_duration">Aktiv: %s</string>
+    <string name="elapsed_time">Verstrichene Zeit</string>
+    <string name="alarm">Wecker</string>
+    <string name="save_draft">Entwurf speichern</string>
+    <string name="finish_calibration">Kalibrierung abschließen</string>
+    <string name="calibrate_map_point_title">Punkt %1$d von %2$d</string>
+    <string name="calibrate_map_point_instructions">Tippe auf der Karte auf diesen Ort und gib dann seine realen Koordinaten ein.</string>
+    <string name="aspect">Hangrichtung</string>
+    <string name="wind_speed">Windgeschwindigkeit</string>
+    <string name="draft">Entwurf</string>
+    <string name="map_calibration_error_same_pixel">Wähle zwei verschiedene Punkte auf der Karte.</string>
+    <string name="map_calibration_error_same_image_axis">Wähle zwei Kartenpunkte, die nicht direkt nebeneinander oder übereinander liegen.</string>
+    <string name="map_calibration_error_same_location">Gib zwei verschiedene reale Orte ein.</string>
+    <string name="map_calibration_error_implausible_scale">Der Kalibrierungsmaßstab wirkt unplausibel. Prüfe beide Kartenpunkte und Koordinaten.</string>
+    <string name="photo_map_disclaimer">Trag immer eine Papierkarte als Reserve mit und prüfe, was Topo zeigt, gegen den Boden.\n\nFoto- und PDF-Karten sind Karten, die du selbst importierst, etwa ein Foto einer Tafel am Wanderweg oder eine gescannte Karte, ausgerichtet an zwei bekannten Punkten.</string>
+    <string name="humidity_must_be_between_0_and_100">Luftfeuchtigkeit muss zwischen 0 und 100 liegen</string>
+    <string name="pref_show_all_bottom_navigation_labels">Alle Beschriftungen der unteren Navigation anzeigen</string>
+    <string name="use_legacy_file_picker">Alten Dateiauswähler verwenden</string>
+    <string name="widget_icon_compatibility_mode">Kompatibilitätsmodus für Widget-Symbole</string>
+    <string name="widget_icon_compatibility_mode_summary">Behebt fehlende Widget-Symbole auf manchen Geräten</string>
+    <string name="turn_back_alarm_channel">Umkehren (Wecker)</string>
+    <string name="references">Quellen</string>
+    <string name="include_mapsforge_backups">Wanderkarten in Sicherungen einschließen</string>
+    <string name="include_mapsforge_backups_summary">Mapsforge-Dateien (.map) können groß sein</string>
+    <string name="show_low_brightness_objects">Schwach leuchtende Sterne/Planeten anzeigen</string>
+    <string name="location_required_for_cell_signals">Für nahe Mobilfunkzellen ist die Standortberechtigung nötig</string>
+    <string name="pref_high_detail_mode_title">Modus mit hoher Detailtiefe</string>
+    <string name="pref_high_detail_mode_summary">Lädt mehr Kacheln für höhere Qualität. Braucht mehr Speicher.</string>
+    <string name="offline_map_import_failed">Karte konnte nicht importiert werden</string>
+    <string name="no_offline_maps">Keine Offlinekarten</string>
+    <string name="unsupported_offline_map_file">Nicht unterstützte Kartendatei</string>
+    <string name="trail_maps">Wanderkarten</string>
+    <string name="map_tool_disclaimer">Die Karte funktioniert ohne Einrichtung: USGS-Topo in den USA, sonst OpenTopoMap, und Höhenlinien überall. Um ein Gebiet ohne Signal zu nutzen, öffne das Menü und wähle „Dieses Gebiet speichern“. Regionspakete von deinem eigenen Server und Karten, die du importierst, werden darüber gezeichnet.</string>
+    <string name="land_national_forest">Nationalforst</string>
+    <string name="land_no_record">Kein Eigentumsnachweis</string>
+    <string name="land_owner_not_listed">Eigentümer nicht aufgeführt</string>
+    <string name="land_owner_not_recorded">Eigentümer nicht erfasst</string>
+    <string name="land_tribal">Stammesland</string>
+    <string name="land_owner_managed_by">%1$s, verwaltet von %2$s</string>
+    <string name="land_access_restricted">Eingeschränkter Zugang</string>
+    <string name="land_access_closed">Für die Öffentlichkeit gesperrt</string>
+    <string name="land_easement">Naturschutzdienstbarkeit</string>
+    <string name="ground_flat">Flacher Boden</string>
+    <string name="ground_slope">%1$s Neigung, Richtung %2$s</string>
+    <string name="moa_amount">%s MOA</string>
+    <string name="mil_amount">%s mil</string>
+    <string name="uses_g1_drag_model">Verwendet das G1-Windwiderstandsmodell</string>
+    <string name="lock_bearing_to_location">Peilung an den Standort binden</string>
+    <string name="lock_bearing_to_location_description">Die Peilungslinie an deinen Startstandort binden</string>
+    <string name="bearing_length">Peilungslänge</string>
+    <string name="bearing_length_description">Die Länge der Peilungslinie, wenn eine Peilung aktiv ist</string>
+    <string name="bearing_length_max">Max.: %s</string>
+    <string name="pref_show_astronomy_bands_title">Sonnenaufgangs-/Untergangsbänder anzeigen</string>
+    <string name="ruggedness">Rauigkeit</string>
+    <string name="multi_direction_shading">Schattierung aus mehreren Richtungen</string>
+    <string name="map_layer_base_map_description">Niedrig aufgelöste farbige Weltkarte</string>
+    <string name="map_layer_trail_maps_description">Deine gespeicherten Wanderkarten</string>
+    <string name="map_layer_elevation_description">Farbkodierte Höhen aus dem digitalen Höhenmodell</string>
+    <string name="map_layer_hillshade_description">Schattiertes Gelände zur Darstellung von Höhenunterschieden</string>
+    <string name="map_layer_ruggedness_description">Farbkodierte Geländerauigkeit auf Basis von Höhenunterschieden</string>
+    <string name="map_layer_slope_description">Farbiges Gelände auf Basis der Neigung</string>
+    <string name="map_layer_aspect_description">Farbiges Gelände auf Basis der Hangrichtung</string>
+    <string name="map_layer_contours_description">Linien für Höhe und Geländesteilheit</string>
+    <string name="map_layer_tides_description">Deine gespeicherten Gezeitentabellen und modellierten Küstengezeiten</string>
+    <string name="map_layer_navigation_show_endpoints">Start- und Endpunkte anzeigen</string>
+    <string name="map_layer_field_guide_sightings_description">Deine Feldführer-Sichtungen</string>
+    <string name="map_layer_solar_eclipse_description">Sichtbarkeitspfad der Sonnenfinsternis</string>
+    <string name="map_layer_lunar_eclipse_description">Sichtbarkeit der Mondfinsternis</string>
+    <string name="map_layer_night_description">Dunkelheits-Überlagerung für die Nacht</string>
+    <string name="smooth">Glatt</string>
+    <string name="hide_flat_ground">Flaches Gelände ausblenden</string>
+    <string name="move_layer_up">Ebene nach oben verschieben</string>
+    <string name="move_layer_down">Ebene nach unten verschieben</string>
+    <string name="biting_flies_mosquitoes">Stechfliegen/Mücken</string>
+    <string name="manage_maps">Karten verwalten</string>
+    <string name="map_type_photo">Foto</string>
+    <string name="map_type_trail">Wanderkarte</string>
+    <string name="map_external">Extern</string>
+    <string name="map_file_missing">Datei fehlt</string>
+    <string name="invalid_trail_map">Ungültige Wanderkarte</string>
+    <string name="invalid_trail_map_message">Die Wanderkartendatei ist ungültig oder fehlt. Du kannst diese Karte löschen und eine neue importieren.</string>
+    <string name="copy_to_trail_sense">Nach Topo kopieren</string>
+    <string name="recording_sighting_for_page">Sichtung von „%s“ wird aufgezeichnet</string>
+    <string name="map_error_invalid_map_file">Ungültige Kartendatei</string>
+    <string name="map_error_access_denied">Zugriff auf Kartendatei verweigert</string>
+    <string name="map_error_unable_to_copy">Kartendatei konnte nicht kopiert werden</string>
+    <string name="color_by_classification">Nach Klassifizierung einfärben</string>
+    <string name="set_as_default_photo">Als Standard festlegen</string>
+    <string name="delete_image_prompt">Bild löschen?</string>
+    <string name="image_index">Bild %1$d/%2$d</string>
+    <string name="last_updated">Zuletzt aktualisiert</string>
+    <string name="path_navigation_follow">Bis zum Ende folgen</string>
+    <string name="path_navigation_reverse">Bis zum Anfang folgen</string>
+    <string name="path_navigation_loop">Ganzen Rundweg folgen</string>
+    <string name="path_navigation_reverse_loop">Ganzen Rundweg rückwärts folgen</string>
+    <string name="path_navigation_to_point">Pfad bis zu diesem Punkt folgen</string>
+    <string name="path_navigation_direct">Direkt navigieren</string>
+    <string name="compass_update_frequency">Kompass-Aktualisierungshäufigkeit</string>
+    <string name="compass_update_frequency_normal">Normal</string>
+    <string name="compass_update_frequency_fast">Schnell</string>
+    <string name="about_write_to">Schreib an %1$s</string>
+    <string name="about_no_mail_app">Es ist keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App stammt von wander wildwood, einem unabhängigen Entwickler: eine Person, keine Firma. Damit ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig. Was du eingibst, bleibt auf diesem Telefon, es sei denn, du sendest es selbst irgendwohin. Nach draußen gehen nur die eigenen Anfragen der App: Anfragen für die Kartenkacheln und Höhendaten des Kartenteils auf dem Bildschirm an The National Map (USGS), OpenTopoMap und Terrain Tiles auf AWS; solange die Ebene „Sammeln“ an ist, eine Anfrage für die Obst- und Nussbäume in diesem Kartenteil (seine Ecken auf etwa 100 m gerundet) an die Overpass-API von OpenStreetMap oder Private.coffee, wenn diese ausgelastet ist, und an Falling Fruit, dazu die Nummer eines Falling-Fruit-Orts, den du öffnest; solange die Ebene „Straßen“ an ist, eine Anfrage für die Straßen und Wege dort an dieselben Overpass-Server; und die Regionspakete, die du selbst von einem Server lädst, den du einstellst. Keine davon enthält deinen Standort, deine Tracks oder Markierungen, und beim Entwickler kommt nichts an.</string>
+    <string name="privacy_contact_title">So erreichst du uns</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder zu allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du verlangen, die über dich gespeicherten Daten zu sehen, sie berichtigen oder löschen zu lassen, ihre Nutzung einzuschränken oder ihr zu widersprechen, eine Kopie mitzunehmen, eine Einwilligung zu widerrufen und dich bei einer Datenschutzbehörde zu beschweren. Da die App das, was sie speichert, nur auf deinem Telefon hält, kannst du das meiste selbst tun: gespeicherte Gebiete unter Einstellungen &gt; Karte &gt; Gespeicherte Gebiete löschen, eine Kopie unter Einstellungen &gt; Sicherung speichern, die Daten der App in den Android-Einstellungen löschen oder die App deinstallieren. Wofür The National Map (USGS), OpenTopoMap, Terrain Tiles auf AWS, die Overpass-API von OpenStreetMap, Private.coffee und Falling Fruit Daten erhalten, regeln deren eigene Datenschutzerklärungen. Ein eigener Server gehört dir: Was er speichert, bestimmst du.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten weiter, daher braucht der Entwickler dafür keine Rechtsgrundlage nach der DSGVO. Was die App auf diesem Telefon tut, tut sie für dich und zu deinem eigenen Gebrauch. Wenn sie einen Dienst oder einen Server anspricht, dann um eine Funktion bereitzustellen, die du nutzt (Art. 6 Abs. 1 lit. b DSGVO).</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon speichert, bleibt, bis du es löschst, die Daten der App in den Android-Einstellungen löschst oder die App deinstallierst. Was außerhalb der App gespeichert, geteilt oder synchronisiert wurde, bleibt dort, bis es dort entfernt wird. Wie lange ein Dienst oder ein Server eine Anfrage speichert, bestimmt, wer ihn betreibt.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App dessen Schalter für den Dunkelmodus. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <string name="settings_duraspeed">DuraSpeed öffnen</string>
+    <string name="settings_duraspeed_summary">Dieses Telefon schließt Apps wenige Minuten, nachdem der Bildschirm dunkel wird, was die Aufzeichnung eines Tracks beenden kann. Tippe auf der erscheinenden Seite auf „Öffnen“ und schalte dann Topo ein: An bedeutet erlaubt.</string>
+    <string name="settings_duraspeed_failed">DuraSpeed ließ sich auf diesem Telefon nicht öffnen.</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+    <string name="geocaches">Geocaches</string>
+    <string name="map_layer_geocaches_description">Geocaches aus den GPX-Dateien, die du in Topo öffnest (eine Geocaching.com-Pocket-Query, die GPX eines Caches oder ein Export aus OpenSAK, GSAK oder c:geo), und von den Opencaching-Seiten für den Bildschirminhalt. Markiere jeden als gefunden oder nicht gefunden und sende deine Besuche später als Feldnotizen an die Seite.</string>
+    <string name="map_layer_geocaches_description_gpx">Geocaches aus den GPX-Dateien, die du in Topo öffnest (eine Geocaching.com-Pocket-Query, die GPX eines Caches oder ein Export aus OpenSAK, GSAK oder c:geo). Markiere jeden als gefunden oder nicht gefunden und sende deine Besuche später als Feldnotizen an die Seite.</string>
+    <string name="geocaches_attribution_long">Caches von den Opencaching-Seiten (opencaching.us, opencaching.de, opencaching.pl, opencaching.nl, opencaching.ro, opencache.uk) über deren OKAPI, unter der Lizenz der jeweiligen Seite. Caches aus GPX-Dateien gehören der Seite, von der sie stammen.</string>
+    <string name="geocaches_attribution_long_gpx">Caches aus GPX-Dateien gehören der Seite, von der sie stammen.</string>
+    <string name="geocaches_zoom_in">Zoome hinein, um Geocaches zu sehen</string>
+    <string name="geocaches_none_yet">Öffne eine Geocache-GPX-Datei, um Caches zu sehen</string>
+    <string name="geocache_owner">Versteckt von %s</string>
+    <string name="geocache_size">%s Behälter</string>
+    <string name="geocache_rating">Schwierigkeit %1$s · Gelände %2$s</string>
+    <string name="geocache_unavailable">Vorübergehend nicht verfügbar</string>
+    <string name="geocache_show_hint">Hinweis anzeigen</string>
+    <string name="geocache_hint_shown">Hinweis: %s</string>
+    <string name="geocache_found_on">Gefunden am %s</string>
+    <string name="geocache_dnf_on">Nicht gefunden am %s</string>
+    <string name="geocache_your_note">Deine Notiz: %s</string>
+    <plurals name="geocache_waypoints">
+        <item quantity="one">%d zusätzlicher Wegpunkt</item>
+        <item quantity="other">%d zusätzliche Wegpunkte</item>
+    </plurals>
+    <string name="geocache_source_gpx">Aus einer GPX-Datei, die du geöffnet hast</string>
+    <string name="geocache_source_opencaching">Von %s</string>
+    <string name="geocache_found">Gefunden</string>
+    <string name="geocache_dnf">Nicht gefunden</string>
+    <string name="geocache_add_note">Notiz</string>
+    <string name="geocache_note_hint">Notiz (optional)</string>
+    <string name="geocache_undo">Rückgängig</string>
+    <string name="geocache_description">Details</string>
+    <string name="geocache_open_page">Webseite</string>
+    <string name="geocaches_menu">Geocaches…</string>
+    <string name="geocaches_open_file">Geocache-Datei öffnen</string>
+    <string name="geocaches_export_field_notes">Feldnotizen exportieren</string>
+    <string name="geocaches_remove_opened">Geöffnete Caches entfernen</string>
+    <string name="geocaches_remove_opened_confirm">Die %d aus Dateien geöffneten Caches entfernen? Deine Markierungen für gefunden und nicht gefunden bleiben.</string>
+    <string name="geocaches_imported">%1$d Caches geöffnet. %2$d jetzt in Topo.</string>
+    <string name="geocaches_import_failed">Keine Geocaches in dieser Datei gefunden.</string>
+    <string name="field_notes_none">Noch keine Besuche zum Exportieren. Markiere einen Cache in seinem Blatt als gefunden oder nicht gefunden.</string>
+    <string name="field_notes_site_gc">Geocaching.com: %d neu</string>
+    <string name="field_notes_site_oc">Opencaching: %d neu</string>
+    <string name="field_notes_all_again">Alle %d Besuche erneut</string>
+    <string name="field_notes_saved">%d Besuche gespeichert. Lade die Datei auf der Feldnotizseite der Seite hoch.</string>
+    <string name="field_notes_not_saved">Die Feldnotizendatei konnte nicht gespeichert werden.</string>
+    <string name="path_section_from_here">Abschnitt von hier</string>
+    <string name="path_section_pick_end">Tippe jetzt auf den Punkt, an dem der Abschnitt endet</string>
+    <string name="path_section_title">Abschnitt %1$s bis %2$s</string>
+    <string name="path_section_stats">%1$s   ↑ %2$s   ↓ %3$s</string>
+    <string name="path_section_follow">Abschnitt folgen</string>
+    <string name="path_section_clear">Leeren</string>
 </resources>
